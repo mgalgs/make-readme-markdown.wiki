@@ -7,3 +7,6 @@ Are you using `make-readme-markdown.el` in your project? Put a pointer here!
 * [`mgalgs/top-o-the-mornin-mode`](https://github.com/mgalgs/top-o-the-mornin-mode)
 * [`coldnew/linum-relative`](https://github.com/coldnew/linum-relative)
 * [`coldnew/pangu-spacing`](https://github.com/coldnew/pangu-spacing)
+* [`coldnew/ac-octave`](https://github.com/coldnew/ac-octave)
+* [`coldnew/org-html5slide`](https://github.com/coldnew/org-html5slide)
+* [`doitian/iy-go-to-char`](https://github.com/doitian/iy-go-to-char)
