@@ -7,6 +7,7 @@ These users will also be included in the regression test suite to make sure we d
 * [`mgalgs/indent-hints-mode`](https://github.com/mgalgs/indent-hints-mode)
 * [`mgalgs/diffview-mode`](https://github.com/mgalgs/diffview-mode)
 * [`mgalgs/top-o-the-mornin-mode`](https://github.com/mgalgs/top-o-the-mornin-mode)
+* [`mgalgs/jumbobuffer`](https://github.com/mgalgs/jumbobuffer)
 * [`coldnew/linum-relative`](https://github.com/coldnew/linum-relative)
 * [`coldnew/pangu-spacing`](https://github.com/coldnew/pangu-spacing)
 * [`coldnew/ac-octave`](https://github.com/coldnew/ac-octave)
