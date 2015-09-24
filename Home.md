@@ -20,3 +20,4 @@ These users will also be included in [the regression test suite](https://github.
 * [`emacs-pe/jist.el`](https://github.com/emacs-pe/jist.el)
 * [`emacs-pe/vagrant.el`](https://github.com/emacs-pe/vagrant.el)
 * [`rranelli/auto-package-update.el`](https://github.com/rranelli/auto-package-update.el)
+* [`rranelli/simple-highlight`](https://github.com/rranelli/simple-highlight)
