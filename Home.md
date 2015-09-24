@@ -4,6 +4,7 @@ These users will also be included in [the regression test suite](https://github.
 
 * [`jart/disaster`](https://github.com/jart/disaster)
 * [`jart/includeme`](https://github.com/jart/includeme)
+* [`jart/js2-closure`](https://github.com/jart/js2-closure)
 * [`mgalgs/indent-hints-mode`](https://github.com/mgalgs/indent-hints-mode)
 * [`mgalgs/diffview-mode`](https://github.com/mgalgs/diffview-mode)
 * [`mgalgs/top-o-the-mornin-mode`](https://github.com/mgalgs/top-o-the-mornin-mode)
