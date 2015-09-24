@@ -15,3 +15,4 @@ These users will also be included in [the regression test suite](https://github.
 * [`doitian/iy-go-to-char`](https://github.com/doitian/iy-go-to-char)
 * [`emacs-pe/pyimpsort.el`](https://github.com/emacs-pe/pyimpsort.el)
 * [`emacs-pe/docean.el`](https://github.com/emacs-pe/docean.el)
+* [`emacs-pe/jist.el`](https://github.com/emacs-pe/jist.el)
