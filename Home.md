@@ -17,3 +17,4 @@ These users will also be included in [the regression test suite](https://github.
 * [`emacs-pe/pyimpsort.el`](https://github.com/emacs-pe/pyimpsort.el)
 * [`emacs-pe/docean.el`](https://github.com/emacs-pe/docean.el)
 * [`emacs-pe/jist.el`](https://github.com/emacs-pe/jist.el)
+* [`emacs-pe/vagrant.el`](https://github.com/emacs-pe/vagrant.el)
