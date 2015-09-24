@@ -13,6 +13,7 @@ These users will also be included in [the regression test suite](https://github.
 * [`coldnew/pangu-spacing`](https://github.com/coldnew/pangu-spacing)
 * [`coldnew/ac-octave`](https://github.com/coldnew/ac-octave)
 * [`coldnew/org-html5slide`](https://github.com/coldnew/org-html5slide)
+* [`coldnew/eshell-autojump`](https://github.com/coldnew/eshell-autojump)
 * [`doitian/iy-go-to-char`](https://github.com/doitian/iy-go-to-char)
 * [`emacs-pe/pyimpsort.el`](https://github.com/emacs-pe/pyimpsort.el)
 * [`emacs-pe/docean.el`](https://github.com/emacs-pe/docean.el)
